@@ -2,259 +2,114 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#13221F">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Careers | Solutions &amp; Delivery Associate | Byetime.AI</title>
-<meta name="description" content="Join Byetime, a fast-growing Odoo Malaysia partner. Learn directly from the founders and help build a company from 0 to 1.">
+<title>Careers | Byetime.AI</title>
+<meta name="description" content="Open roles at Byetime, a fast-growing Odoo Malaysia partner. Learn directly from the founders and help build a company from 0 to 1.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#13221F; --surface:#1C3530; --text:#F8EFD8; --muted:#C5D0C9;
-  --line:rgba(248,239,216,.14); --line-strong:rgba(248,239,216,.32);
-  --red:#E8473F; --red-text:#FF8F86; --red-soft:rgba(232,71,63,.18);
-  --amber:#F8AF32; --chip:#24423C; --field:#13221F;
-  --deep:#0C1714; --footer:#0A1311;
-  color-scheme:dark;
-}
+:root{--bg:#13221F;--surface:#1C3530;--text:#F8EFD8;--muted:#C5D0C9;--line:rgba(248,239,216,.14);--line-strong:rgba(248,239,216,.32);--red:#E8473F;--red-text:#E26470;--amber:#F8AF32;--chip:#24423C;--footer:#0A1311;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth}
 body{font-family:Poppins,"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-section{padding:72px 0}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em;color:var(--text)}
-h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:700}
-h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:700;margin-bottom:14px}
-h3{font-size:1.05rem;font-weight:600}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:700}
 .eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red-text);margin-bottom:14px}
-.lead{font-size:1.1rem;color:var(--muted);max-width:640px}
-
-/* nav */
-nav{position:sticky;top:0;z-index:10;background:rgba(19,34,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:700;font-size:1.2rem;text-decoration:none;letter-spacing:-.02em;color:var(--text)}
-.logo span{color:var(--red)}
-.navlinks{display:flex;gap:22px;align-items:center;font-size:.9rem;font-weight:500}
-.navlinks a{text-decoration:none}
-.navlinks a:not(.btn):hover{color:var(--red-text)}
-
-/* buttons */
-.btn{display:inline-block;background:var(--red);color:#fff;font:600 1rem Poppins,sans-serif;padding:14px 28px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
-.btn:hover{transform:translateY(-2px);background:#d63f37;box-shadow:0 8px 20px rgba(232,71,63,.35)}
-.btn.small{padding:9px 18px;font-size:.88rem}
-.btn:disabled{opacity:.6;cursor:wait;transform:none}
-
-/* hero */
-.hero{padding:84px 0 72px}
-.hero p.lead{margin:20px 0 30px}
+.lead{font-size:1.1rem;color:var(--muted);max-width:640px;margin-top:18px}
+.hero{padding:84px 0 40px}
 .hero h1 em{font-style:normal;color:#FA5850}
-
-/* surface section */
-.alt{background:var(--surface)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:34px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:26px}
-.card .num{font-size:.8rem;font-weight:700;color:var(--amber);margin-bottom:10px;letter-spacing:.1em}
-.card h3{margin-bottom:8px}
-.card p{font-size:.93rem;color:var(--muted)}
-
-/* growth path */
-.path{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px;font-weight:600;font-size:.9rem}
-.path span.s{background:var(--chip);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
-.path span.s.now{background:var(--red);border-color:var(--red);color:#fff}
-.path i{font-style:normal;color:var(--amber)}
-
-/* day in the life */
-.timeline{margin-top:36px;border-left:3px solid var(--red)}
-.slot{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:0 0 26px 22px;position:relative}
-.slot::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
-.slot time{font-weight:700;color:var(--red-text);font-size:.95rem}
-.slot p{font-size:.95rem;color:var(--muted);margin-top:2px}
-.note{background:var(--surface);border:1px dashed var(--amber);border-radius:16px;padding:18px 22px;margin-top:10px;font-size:.93rem;color:var(--muted)}
-.note strong{color:var(--amber)}
-
-/* lists */
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;margin-top:30px}
-ul.tick{list-style:none}
-ul.tick li{padding:8px 0 8px 30px;position:relative;font-size:.96rem;color:var(--muted)}
-ul.tick li b{color:var(--text)}
-ul.tick li::before{content:"";position:absolute;left:0;top:15px;width:14px;height:14px;border-radius:50%;background:var(--red)}
-ul.tick.orange li::before{background:var(--amber)}
-
-/* form */
-.formbox{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;margin-top:30px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.full{grid-column:1/-1}
-label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px}
-label small{font-weight:400;color:var(--muted)}
-input,select,textarea{width:100%;font:400 .96rem Poppins,sans-serif;color:var(--text);background:var(--field);border:1.5px solid var(--line-strong);border-radius:10px;padding:12px 14px;outline:none;transition:border .15s}
-input::placeholder,textarea::placeholder{color:rgba(197,208,201,.55)}
-input:focus,select:focus,textarea:focus{border-color:var(--red)}
-select option{background:var(--bg);color:var(--text)}
-textarea{min-height:130px;resize:vertical}
-.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
-.msg{margin-top:18px;padding:14px 18px;border-radius:10px;font-size:.94rem;display:none}
-.msg.ok{display:block;background:rgba(80,180,110,.16);color:#9be3b0}
-.msg.err{display:block;background:var(--red-soft);color:var(--red-text)}
-.count{font-size:.78rem;color:var(--muted);text-align:right;margin-top:4px}
-
+section{padding:24px 0 96px}
+.roles h2{font-size:1.1rem;font-weight:600;color:var(--muted);margin-bottom:18px}
+.role{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px 28px;text-decoration:none;transition:transform .15s,border-color .15s}
+.role:hover{transform:translateY(-2px);border-color:var(--red)}
+.role h3{font-size:1.2rem;font-weight:600;margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.88rem;color:var(--muted)}
+.go{flex-shrink:0;background:var(--red);color:#fff;font-weight:600;font-size:.95rem;border-radius:10px;padding:12px 22px}
+.role:hover .go{background:#d63f37}
+.note{margin-top:28px;font-size:.95rem;color:var(--muted)}
+.note a{color:var(--text)}
 footer{background:var(--footer);color:var(--muted);padding:42px 0;font-size:.86rem}
 footer a{color:var(--text)}
-footer .logo{display:block;margin-bottom:8px}
-
-#apply .formbox{background:var(--bg)}
-#apply input,#apply select,#apply textarea{background:var(--surface)}
-
-@media(max-width:640px){
-  section{padding:52px 0}
-  .navlinks a.hide{display:none}
-  .grid{grid-template-columns:1fr}
-  .slot{grid-template-columns:1fr;gap:2px}
-  .formbox{padding:22px}
+/* Header (matches byetime.ai) */
+.red{color:var(--red)}
+.hwrap{max-width:1280px;margin:0 auto;padding-left:clamp(20px,4vw,32px);padding-right:clamp(20px,4vw,32px)}
+.site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s}
+.site-header.scrolled{border-bottom-color:var(--line)}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.logo img{display:block;height:40px;width:auto}
+.logo{font-size:26px;font-weight:700;letter-spacing:-.5px;text-decoration:none;color:var(--text)}
+.nav{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:500}
+.nav a.link{text-decoration:none}
+.nav a.link:hover,.nav a.link.current{color:var(--red-text)}
+.menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line-strong);background:var(--surface);color:var(--text);cursor:pointer;align-items:center;justify-content:center}
+.mobile-menu{display:none}
+@media (max-width:860px){
+  .nav .link{display:none}
+  .menu-btn{display:inline-flex}
+  .mobile-menu.open{display:flex;flex-direction:column;gap:4px;padding:8px clamp(20px,4vw,32px) 18px;border-top:1px solid var(--line)}
+  .mobile-menu a{text-decoration:none;font-size:17px;font-weight:600;padding:12px 4px;border-bottom:1px solid var(--line)}
+  .logo{font-size:22px}
+  .logo img{height:32px}
 }
+
+@media(max-width:640px){.role{flex-direction:column;align-items:flex-start}.hero{padding:56px 0 24px}}
 </style>
 </head>
 <body>
-
-<nav>
-  <div class="wrap">
-    <a class="logo" href="https://byetime.ai">Byetime<span>.AI</span></a>
-    <div class="navlinks">
-      <a class="btn small" href="#apply">Apply</a>
-    </div>
+<header class="site-header" id="top">
+  <div class="hwrap header-row">
+    <a class="logo" href="/"><img src="/logo.png" alt="Byetime.AI" width="213" height="40"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="link" href="/">Home</a>
+      <a class="link" href="/#services">Our Services</a>
+      <a class="link" href="/#about">About Us</a>
+      <a class="link current" href="/careers">Careers</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </nav>
   </div>
-</nav>
-
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="/">Home</a>
+    <a href="/#services">Our Services</a>
+    <a href="/#about">About Us</a>
+    <a href="/careers">Careers</a>
+  </div>
+</header>
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow">We're hiring &middot; Shah Alam, Selangor</span>
-    <h1><em>Solutions &amp; Delivery Associate</em><br>Build a company from 0 to 1</h1>
-    <p class="lead">Byetime is a fast-growing Odoo Malaysia partner helping SMEs run on one connected system. You'll work alongside the two founders, on real client projects, from week one.</p>
-    <a class="btn" href="#apply">Apply now &rarr;</a>
+    <span class="eyebrow">Careers</span>
+    <h1><em>Join Byetime.</em><br>Build a company from 0 to 1</h1>
+    <p class="lead">We're a fast-growing Odoo Malaysia partner helping SMEs run on one connected system. Work directly with the founders and grow with us.</p>
   </div>
 </header>
 
-<section class="alt" id="grow">
+<section class="roles">
   <div class="wrap">
-    <span class="eyebrow">Why join us</span>
-    <h2>Grow faster than you would anywhere else.</h2>
-    <p class="lead">We're one of the fastest-growing Odoo partners in Malaysia, and we're still small. That means you see how the whole business works, not just one corner of it.</p>
-    <div class="cards">
-      <div class="card"><div class="num">01</div><h3>Learn directly from the founders</h3><p>Kiwi and Raymond work with you on scoping, solutioning and delivery. You get feedback on real work, not a training deck.</p></div>
-      <div class="card"><div class="num">02</div><h3>See a company go from 0 to 1</h3><p>Sales, delivery, hiring, systems. You'll be close to every decision and can shape how we work as we grow.</p></div>
-      <div class="card"><div class="num">03</div><h3>Become a real Odoo consultant</h3><p>Discovery, fit-gap, configuration, data migration, go-live and support. You'll touch the full project cycle, not one slice of it.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="growth">
-  <div class="wrap">
-    <span class="eyebrow">Growth potential</span>
-    <h2>Where this role can take you.</h2>
-    <p class="lead">We grow people with the company. As you take on more clients and more responsibility, your scope and title grow with it.</p>
-    <div class="path">
-      <span class="s now">Solutions &amp; Delivery Associate</span><i>&rarr;</i>
-      <span class="s">Solutions Consultant</span><i>&rarr;</i>
-      <span class="s">Senior Consultant</span><i>&rarr;</i>
-      <span class="s">Lead</span>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="day">
-  <div class="wrap">
-    <span class="eyebrow">The reality</span>
-    <h2>A day in the life.</h2>
-    <p class="lead">A typical day looks like this. We'd rather you see the real thing before you apply.</p>
-    <div class="timeline">
-      <div class="slot"><time>9:00 am</time><div><h3>Quick stand-up with the founders</h3><p>What's happening and what you're working on. You leave knowing what to do and what everyone else is doing to grow the company.</p></div></div>
-      <div class="slot"><time>9:30 am</time><div><h3>Meeting a newly signed client to do the BRD</h3><p>A client has just signed. You sit in on the kickoff, ask how they run sales, stock, purchasing and finance today, and write it up as a Business Requirements Document the whole team can build from.</p></div></div>
-      <div class="slot"><time>11:30 am</time><div><h3>Client call: walk through a POC</h3><p>You show a client a working Odoo proof of concept built around their own process. You note what fits, what doesn't, and what they ask for next.</p></div></div>
-      <div class="slot"><time>2:00 pm</time><div><h3>Odoo setup and implementation</h3><p>You set up what the client has confirmed: modules, users, approval flows, master data and reports. Requirements are agreed, so you configure to match and test before showing them.</p></div></div>
-      <div class="slot"><time>4:00 pm</time><div><h3>Support client</h3><p>A live client has an issue, like an invoice that won't post or a stock figure that looks off. You trace the cause, fix it or escalate with clear context, and explain it in plain language.</p></div></div>
-      <div class="slot"><time>5:00 pm</time><div><h3>Solutioning for a new client</h3><p>You work through a new prospect's needs and map them to Odoo: which modules, what needs customising, rough effort. The founders review your draft and show how they'd scope it.</p></div></div>
-    </div>
-    <div class="note"><strong>Being honest:</strong> not every day is like this. Go-live week runs longer, some days are mostly spreadsheets, and clients can be stressed or unclear. If you like solving real business problems and being trusted early, you'll do well here.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">The role</span>
-    <h2>What you'll do, and who we're looking for.</h2>
-    <div class="two">
+    <h2>Open roles</h2>
+    <a class="role" href="/careers/solutions-delivery-associate">
       <div>
-        <h3 style="margin-bottom:8px">What you'll do</h3>
-        <ul class="tick">
-          <li><b>Solutioning:</b> join discovery, write requirements and BRDs, run fit-gap, support demos and POCs.</li>
-          <li><b>Delivery:</b> coordinate day-to-day project work, timelines, UAT and go-live.</li>
-          <li><b>Technical:</b> configure Odoo modules, prepare and import data, build reports and simple customisations.</li>
-          <li><b>Support:</b> train users, write SOPs, triage post go-live issues.</li>
-        </ul>
+        <h3>Solutions &amp; Delivery Associate</h3>
+        <div class="meta"><span>Odoo implementation</span><span>Shah Alam, Selangor</span><span>Full-time</span></div>
       </div>
-      <div>
-        <h3 style="margin-bottom:8px">Who we're looking for</h3>
-        <ul class="tick orange">
-          <li>Diploma or degree in IT, business, accounting or similar.</li>
-          <li>1 to 3 years in ERP implementation, business analysis, IT support or project coordination. Strong fresh grads are welcome.</li>
-          <li>Strong ownership, good communication and willingness to learn.</li>
-          <li>Clear English. Bahasa Malaysia or Mandarin is a plus.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="apply">
-  <div class="wrap">
-    <span class="eyebrow">Apply</span>
-    <h2>Tell us a bit about you.</h2>
-    <p class="lead">Takes about 5 minutes. We read every application that follows the instructions. <b>Start your answer to Question 1 with the phrase "Odoo-ready".</b></p>
-
-    <form class="formbox" id="form" novalidate>
-      <div class="grid">
-        <div><label for="name">Full name *</label><input id="name" name="name" required autocomplete="name"></div>
-        <div><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-        <div><label for="phone">WhatsApp number *</label><input id="phone" name="phone" type="tel" placeholder="+60 12-345 6789" required autocomplete="tel"></div>
-        <div><label for="location">Where are you based? *</label><input id="location" name="location" placeholder="e.g. Petaling Jaya" required></div>
-        <div><label for="experience">ERP / Odoo experience *</label>
-          <select id="experience" name="experience" required>
-            <option value="">Select one</option>
-            <option>None yet, fresh graduate</option>
-            <option>Less than 1 year</option>
-            <option>1 to 3 years</option>
-            <option>3+ years</option>
-          </select></div>
-        <div><label for="notice">Notice period *</label>
-          <select id="notice" name="notice" required>
-            <option value="">Select one</option>
-            <option>Immediate</option>
-            <option>1 month</option>
-            <option>2 months</option>
-            <option>3 months or more</option>
-          </select></div>
-        <div><label for="salary">Expected monthly salary (RM) *</label><input id="salary" name="salary" inputmode="numeric" placeholder="e.g. 4000" required></div>
-        <div><label for="linkedin">LinkedIn or CV link *</label><input id="linkedin" name="linkedin" placeholder="https://" required></div>
-
-        <div class="full"><label for="q1">1. Why this role? *</label>
-          <textarea id="q1" name="q1" required placeholder="Remember to start with the phrase from the instructions above."></textarea></div>
-
-        <div class="full"><label for="video">2. 60-second intro *</label>
-          <input id="video" name="video" required placeholder="Paste a Google Drive, Loom or YouTube (unlisted) link. Tell us who you are and what you've worked on."></div>
-
-        <div class="hp" aria-hidden="true"><label>Leave this empty</label><input name="website" tabindex="-1" autocomplete="off"></div>
-      </div>
-      <div style="margin-top:24px"><button class="btn" type="submit" id="submit">Submit application</button></div>
-      <div class="msg" id="msg" role="status"></div>
-    </form>
+      <span class="go">View role &rarr;</span>
+    </a>
+    <p class="note">Don't see a fit? Email <a href="mailto:sales@byetime.ai">sales@byetime.ai</a> and tell us how you'd help.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="https://byetime.ai">Byetime<span>.AI</span></a>
+    <a class="logo" href="/" style="display:block;margin-bottom:8px"><img src="/logo.png" alt="Byetime.AI" width="196" height="37" style="height:37px;width:auto;display:block"></a>
     <p>Odoo Malaysia Certified Partner helping SMEs run on one connected system.</p>
     <p style="margin-top:10px"><a href="mailto:sales@byetime.ai">sales@byetime.ai</a> &middot; <a href="https://wa.me/60173133284">WhatsApp us</a></p>
     <p style="margin-top:10px">&copy; 2026 Byetime Consulting and Solution (M) Sdn. Bhd. (202601018299). All rights reserved.</p>
@@ -262,41 +117,10 @@ footer .logo{display:block;margin-bottom:8px}
 </footer>
 
 <script>
-// 1) After deploying the Google Apps Script (see SETUP.md), paste its web app URL here.
-const APPS_SCRIPT_URL = "https://script.google.com/a/macros/byetime.ai/s/AKfycbzURzUiboqtNbw1RmWa-xCmRA9css-jGvr26DDuCwSfiJiM3BKL-lcDHYmBoqAg1C6oug/exec";
-
-const form = document.getElementById('form');
-const msg  = document.getElementById('msg');
-const btn  = document.getElementById('submit');
-const t0   = Date.now();
-
-function show(type, text){ msg.className = 'msg ' + type; msg.textContent = text; }
-
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  msg.className = 'msg';
-
-  for (const el of form.querySelectorAll('[required]')) {
-    if (!el.value.trim()) { el.focus(); return show('err', 'Please fill in all fields marked *.'); }
-  }
-  if (!/^\S+@\S+\.\S+$/.test(form.email.value)) { form.email.focus(); return show('err', 'Please enter a valid email.'); }
-  if (!/^https?:\/\//i.test(form.video.value.trim())) { form.video.focus(); return show('err', 'Please paste a link (starting with https://) to your 60-second intro.'); }
-  if (APPS_SCRIPT_URL.startsWith('PASTE')) return show('err', 'Form is not connected yet. Please WhatsApp us instead.');
-
-  const data = new URLSearchParams(new FormData(form));
-  data.append('seconds', Math.round((Date.now() - t0) / 1000));
-
-  btn.disabled = true; btn.textContent = 'Sending...';
-  try {
-    await fetch(APPS_SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: data });
-    form.reset();
-    show('ok', "Thanks! We've got your application. If it's a fit, we'll WhatsApp you within a week.");
-  } catch (err) {
-    show('err', 'Something went wrong. Please try again or WhatsApp us.');
-  } finally {
-    btn.disabled = false; btn.textContent = 'Submit application';
-  }
-});
+const hdr=document.querySelector('.site-header'),mb=document.querySelector('.menu-btn'),mm=document.getElementById('mobile-menu');
+window.addEventListener('scroll',()=>hdr.classList.toggle('scrolled',window.scrollY>8),{passive:true});
+mb.addEventListener('click',()=>{const o=mm.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
 </script>
 </body>
 </html>
